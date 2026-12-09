@@ -60,7 +60,7 @@ jobs:
 
       # The Python package (U4; NFR-U4-33), on 3.11, the oldest supported.
       - name: Set up uv (exact version)
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           version: '0.13.8'
           enable-cache: false
@@ -117,7 +117,7 @@ jobs:
 
       # And, from U4, the Python driver's, in the locked environment.
       - name: Set up uv (exact version)
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           version: '0.13.8'
           enable-cache: false
@@ -260,7 +260,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Set up uv (exact version)
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           version: '0.13.8'
           enable-cache: false
@@ -358,7 +358,7 @@ jobs:
           node-version-file: .node-version
 
       - name: Set up uv (exact version)
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           version: '0.13.8'
           enable-cache: false
@@ -522,7 +522,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Set up uv (exact version)
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           version: '0.13.8'
           enable-cache: false
